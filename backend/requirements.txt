@@ -43,7 +43,7 @@ pydantic==2.14.1
     # via openai
 pydantic-core==2.50.5
     # via pydantic
-pymupdf==2.0
+pymupdf==2.3
     # via savorswipe-backend
 python-dateutil==4.0.0
     # via botocore
